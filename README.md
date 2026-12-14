@@ -11,6 +11,14 @@ Flutter апликација за распоред на испити, со ст�
 - Клик на картичка го отвора деталниот преглед на испитот, со преостанатото време
   до испитот во формат „X дена, Y часа“.
 
+## Слики од екранот
+
+<p>
+  <img src="screenshots/exam_list.png" alt="Листа на испити" width="250">
+  <img src="screenshots/exam_detail_upcoming.png" alt="Детали за претстоен испит" width="250">
+  <img src="screenshots/exam_detail_past.png" alt="Детали за поминат испит" width="250">
+</p>
+
 ## Структура
 
 ```
